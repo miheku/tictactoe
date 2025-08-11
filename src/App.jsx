@@ -10,7 +10,8 @@ const winning = [ [0,1,2] , [0,3,6] , [0,4,8],
 [1,4,7],[2,4,6],[2,5,8],[3,4,5],[6,7,8]]
 const[win,setWin] = useState({winner:"No winners", win:false})
 function flip(e){
-  if(playerOne === true){
+  if(win.win === false){
+if(playerOne === true){
 e.target.src = x
 setPOne(prev => [...prev,parseInt(e.target.id)].sort())
 setPlayer(prev => !prev)
@@ -19,6 +20,8 @@ setPlayer(prev => !prev)
     setPlayer(prev => !prev)
     setPTwo(prev => [...prev,parseInt(e.target.id)].sort())
   }
+  }
+  
 }
 useEffect(()=>{
 winning.forEach(element => {
