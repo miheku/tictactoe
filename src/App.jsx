@@ -1,4 +1,4 @@
-import { use, useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import x from './assets/x.png'
 import blank from './assets/blank.png'
 import o from './assets/o.png'
@@ -38,6 +38,7 @@ winning.forEach(element => {
 });
 },[playerOne])
 function reset(){
+  setCount(0)
   setPlayer(true)
   setPOne([])
   setPTwo([])
